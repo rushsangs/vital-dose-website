@@ -1,0 +1,22 @@
+{%- assign about = site.sections | where: "slug", "about" | first -%}
+<section class="section strip-grey" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-5 mb-4 mb-md-0">
+        <div class="about-photo">
+          {% if about.photo and about.photo != "" %}
+          <img src="{{ about.photo | relative_url }}" alt="{{ about.title }}" />
+          {% else %}
+          <img src="{{ '/images/illustrations/reading.svg' | relative_url }}" alt="" />
+          {% endif %}
+        </div>
+      </div>
+      <div class="col-12 col-md-7">
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">{{ about.title }}</h2>
+        {% if about.subtitle %}<p class="section-subtitle">{{ about.subtitle }}</p>{% endif %}
+        <div class="content">{{ about.content | markdownify }}</div>
+      </div>
+    </div>
+  </div>
+</section>

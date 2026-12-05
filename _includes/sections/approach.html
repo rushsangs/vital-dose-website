@@ -1,0 +1,19 @@
+<section class="section strip-grey" id="approach">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Our approach</p>
+      <h2 class="section-title">Care that starts with listening</h2>
+    </div>
+    <div class="row justify-content-center">
+      {% for feature in site.data.features %}
+      <div class="col-12 col-md-6 col-lg-4 mb-3">
+        <div class="feature">
+          <div class="feature-image">{% include icon.html name=feature.icon %}</div>
+          <h3 class="feature-title">{{ feature.title }}</h3>
+          <p class="feature-content">{{ feature.description }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,13 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <p class="footer-title">{{ site.title }}</p>
+      <ul>
+        {% assign footermenu = site.data.menus.footer | sort: 'weight' %}
+        {% for item in footermenu %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</footer>

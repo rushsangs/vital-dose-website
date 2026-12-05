@@ -1,0 +1,9 @@
+<nav id="main-menu" class="main-menu" aria-label="Main">
+  {% assign mainmenu = site.data.menus.main | sort: 'weight' %}
+  <ul>
+    {% for item in mainmenu %}
+    <li><a href="{{ item.url | relative_url }}">{{ item.name }}</a></li>
+    {% endfor %}
+    <li class="menu-cta">{% include whatsapp-link.html class="button button-whatsapp button-small" text="Book on WhatsApp" icon=true %}</li>
+  </ul>
+</nav>

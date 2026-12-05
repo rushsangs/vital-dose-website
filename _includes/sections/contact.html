@@ -1,0 +1,29 @@
+{%- assign c = site.data.contact -%}
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">Book a consultation</h2>
+      <p class="section-subtitle">Message us on WhatsApp or call to book an appointment in clinic or online.</p>
+    </div>
+    <div class="row">
+      <div class="col-12 col-lg-5 mb-4 mb-lg-0">
+        <ul class="contact-list">
+          {% if c.address %}<li>{% include icon.html name="pin" %}<div><strong>Clinic</strong><br>{{ c.address | strip | newline_to_br }}</div></li>{% endif %}
+          {% if c.phone %}<li>{% include icon.html name="phone" %}<div><strong>Phone</strong><br><a href="tel:{{ c.phone | remove: ' ' }}">{{ c.phone }}</a></div></li>{% endif %}
+          {% if c.email %}<li>{% include icon.html name="mail" %}<div><strong>Email</strong><br><a href="mailto:{{ c.email }}">{{ c.email }}</a></div></li>{% endif %}
+          {% if c.hours %}<li>{% include icon.html name="clock" %}<div><strong>Clinic hours</strong>{% for h in c.hours %}<br>{{ h.days }}: {{ h.time }}{% endfor %}</div></li>{% endif %}
+        </ul>
+        {% include whatsapp-link.html class="button button-whatsapp" text="Book on WhatsApp" icon=true %}
+      </div>
+      <div class="col-12 col-lg-7">
+        {% if c.map_embed_url and c.map_embed_url != "" %}
+        <iframe class="contact-map" src="{{ c.map_embed_url }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to {{ site.title }}"></iframe>
+        {% else %}
+        <div class="contact-map contact-map-placeholder"><p>Google Map will appear here once <code>map_embed_url</code> is set in <code>_data/contact.yml</code>.</p></div>
+        {% endif %}
+      </div>
+    </div>
+    <p class="disclaimer">Homeopathic treatment is not a substitute for emergency medical care. In an emergency, please contact your nearest hospital.</p>
+  </div>
+</section>

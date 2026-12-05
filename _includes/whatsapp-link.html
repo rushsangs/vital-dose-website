@@ -1,0 +1,9 @@
+{%- comment -%}
+  A link that opens a WhatsApp chat with the clinic.
+  Params: class, text (optional), icon (true/false)
+{%- endcomment -%}
+{%- assign wa = site.whatsapp -%}
+<a class="{{ include.class }}" href="https://wa.me/{{ wa.number }}?text={{ wa.message | url_encode }}" target="_blank" rel="noopener" aria-label="{{ wa.label }}">
+  {%- if include.icon -%}{% include icon.html name="whatsapp" %}{%- endif -%}
+  {%- if include.text -%}<span>{{ include.text }}</span>{%- endif -%}
+</a>

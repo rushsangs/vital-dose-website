@@ -1,0 +1,7 @@
+# Footer social links. Remove an entry to hide it.
+- name: "Instagram"
+  link: "https://instagram.com/" # TODO: clinic's Instagram profile
+  image: "images/social/instagram.svg"
+- name: "Email"
+  link: "mailto:hello@example.com" # TODO: clinic email
+  image: "images/social/email.svg"

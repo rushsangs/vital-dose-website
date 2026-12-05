@@ -1,0 +1,10 @@
+# "Our Approach" cards. icon: one of leaf, chat, globe (see _includes/icon.html).
+- title: "Unhurried first consultation"
+  icon: chat
+  description: "Your first visit is a detailed conversation about your health history, lifestyle and concerns, so treatment is based on you as a whole person."
+- title: "Individualised remedies"
+  icon: leaf
+  description: "Remedies are chosen for your specific picture of symptoms and reviewed at every follow-up as your health changes."
+- title: "In clinic or online"
+  icon: globe
+  description: "Visit us in Mumbai, or consult from anywhere by video call, with remedies dispatched to your door."

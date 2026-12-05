@@ -1,0 +1,25 @@
+# One-page navigation: each url points to a section id on the home page.
+main:
+  - name: "About"
+    url: "/#about"
+    weight: 1
+  - name: "Treatments"
+    url: "/#treatments"
+    weight: 2
+  - name: "Our Approach"
+    url: "/#approach"
+    weight: 3
+  - name: "Contact"
+    url: "/#contact"
+    weight: 4
+
+footer:
+  - name: "About"
+    url: "/#about"
+    weight: 1
+  - name: "Treatments"
+    url: "/#treatments"
+    weight: 2
+  - name: "Contact"
+    url: "/#contact"
+    weight: 3

@@ -1,0 +1,30 @@
+---
+layout: default
+bodyClass: "page-home"
+---
+
+{% comment %} Hero: text comes from index.md {% endcomment %}
+<section class="intro" id="top">
+  <div class="container">
+    <div class="row justify-content-start align-items-center">
+      <div class="col-12 col-md-7 col-lg-6 order-2 order-md-1">
+        <p class="eyebrow">{{ site.tagline }}</p>
+        {{ content }}
+        <div class="intro-actions">
+          <a class="button button-primary" href="#contact">Book a consultation</a>
+          {% include whatsapp-link.html class="button button-outline" text="WhatsApp us" %}
+        </div>
+      </div>
+      {% if page.intro_image %}
+      <div class="col-12 col-md-5 col-lg-6 order-1 order-md-2">
+        <img alt="" class="intro-image" src="{{ page.intro_image | relative_url }}" />
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% include sections/about.html %}
+{% include sections/treatments.html %}
+{% include sections/approach.html %}
+{% include sections/contact.html %}

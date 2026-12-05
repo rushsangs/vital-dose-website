@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {%- assign description = page.description | default: site.description -%}
+  <meta name="description" content="{{ description }}" />
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link href="{{ '/assets/css/style.css' | relative_url }}" rel="stylesheet">
+  <meta property="og:title" content="{{ page.title | default: site.title }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+  <meta property="og:description" content="{{ description }}" />
+  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}" />{% endif %}
+</head>
+
+<body class="page {{ layout.bodyClass }}">
+  {% include main-menu-mobile.html %}
+  {% include header.html %}
+  <main id="wrapper" class="wrapper">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  {% include sub-footer.html %}
+  {% include whatsapp-link.html class="whatsapp-float" icon=true %}
+  <script src="{{ '/assets/js/scripts.js' | relative_url }}"></script>
+  {% include google-analytics.html %}
+</body>
+</html>

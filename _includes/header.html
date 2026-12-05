@@ -1,0 +1,18 @@
+<header class="header">
+  <div class="container">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      {% if site.logo.desktop and site.logo.desktop != "" %}
+      <img class="brand-logo brand-logo-desktop" style="height: {{ site.logo.desktop_height }}" alt="{{ site.title }}" src="{{ site.logo.desktop | relative_url }}" />
+      <img class="brand-logo brand-logo-mobile" style="height: {{ site.logo.mobile_height }}" alt="{{ site.title }}" src="{{ site.logo.mobile | default: site.logo.desktop | relative_url }}" />
+      {% else %}
+      <span class="brand-mark">{% include icon.html name="leaf" %}</span>
+      <span class="brand-text">
+        <span class="brand-name">{{ site.title }}</span>
+        <span class="brand-tagline">{{ site.tagline }}</span>
+      </span>
+      {% endif %}
+    </a>
+    {% include main-menu.html %}
+    {% include hamburger.html %}
+  </div>
+</header>

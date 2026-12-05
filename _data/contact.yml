@@ -1,0 +1,13 @@
+# TODO: replace every placeholder below with the clinic's real details.
+address: |
+  [Clinic name / building], [Street]
+  [Area], Mumbai – 4000XX
+phone: "+91 00000 00000"
+email: "hello@example.com"
+hours:
+  - days: "Monday – Saturday"
+    time: "10:00 am – 1:00 pm, 5:00 pm – 8:00 pm"
+  - days: "Sunday"
+    time: "By appointment"
+# Google Maps: open the clinic on maps.google.com → Share → Embed a map → copy the src URL.
+map_embed_url: ""

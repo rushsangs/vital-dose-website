@@ -1,0 +1,42 @@
+title: "The Vital Dose"
+tagline: "Homeopathy Clinic, Mumbai"
+description: "The Vital Dose is a homeopathy clinic in Mumbai led by Dr. Mallika Kenia, offering individualised homeopathic care in clinic and online."
+url: "" # e.g. "https://www.thevitaldose.com" once the domain is set up
+baseurl: ""
+permalink: pretty
+
+# Brand logo. Leave desktop/mobile empty to show the text wordmark.
+# When the icon is ready, drop it in images/logo/ and set the paths, e.g.
+#   desktop: "images/logo/logo.svg"
+logo:
+  desktop: ""
+  desktop_height: "40px"
+  mobile: ""
+  mobile_height: "36px"
+
+# Floating WhatsApp button.
+# number: country code + number, digits only (no +, spaces or dashes).
+whatsapp:
+  number: "910000000000" # TODO: replace with the clinic's WhatsApp number
+  message: "Hello Dr. Kenia, I would like to book a consultation at The Vital Dose."
+  label: "Chat on WhatsApp"
+
+collections:
+  sections:
+    output: false
+  treatments:
+    output: false
+    sort_by: weight
+
+sass:
+  style: compressed
+  quiet_deps: true
+  silence_deprecations: ["import", "global-builtin", "color-functions"]
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+  - LICENSE-THEME
+  - README.md

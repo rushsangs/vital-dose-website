@@ -1,0 +1,20 @@
+<section class="section" id="treatments">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Treatments</p>
+      <h2 class="section-title">How we can help</h2>
+      <p class="section-subtitle">Homeopathic care for acute and long-standing concerns, for every age.</p>
+    </div>
+    <div class="row">
+      {% for t in site.treatments %}
+      <div class="col-12 col-sm-6 col-lg-4 mb-3">
+        <div class="card-treatment">
+          <span class="card-icon">{% include icon.html name="drop" %}</span>
+          <h3>{{ t.title }}</h3>
+          <div>{{ t.content | markdownify }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
