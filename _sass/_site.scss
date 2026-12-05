@@ -211,6 +211,56 @@ section[id] {
     border-radius: 12px;
   }
 }
+.about-portrait {
+  position: relative;
+  width: min(100%, 240px);
+  @include media-breakpoint-up(md) {
+    width: min(100%, 340px);
+  }
+  margin: 0 auto;
+  aspect-ratio: 1;
+  // Soft offset circle behind the photo
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: $secondary;
+    opacity: 0.45;
+    transform: translate(14px, 14px);
+  }
+  img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid $white;
+    box-shadow: 0 12px 30px rgba($primary-dark, 0.15);
+  }
+}
+.about-gallery {
+  margin-top: 50px;
+  row-gap: 24px;
+  figure {
+    margin: 0;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba($primary-dark, 0.08);
+  }
+  figcaption {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: $steel;
+    text-align: center;
+  }
+}
 
 // Treatment cards
 .card-treatment {

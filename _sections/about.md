@@ -2,8 +2,19 @@
 # Content for the "About" section on the home page (#about).
 title: "About Dr. Mallika Kenia"
 subtitle: "Homeopath & founder, The Vital Dose"
-# Add a portrait to images/ and set the path here, e.g. "images/dr-mallika-kenia.jpg"
-photo: ""
+# Portrait, shown in a circle. Use a square image with the face centred.
+photo: "images/about/profile-square.jpg"
+# Photo strip under the About text. Landscape (3:2) photos work best.
+gallery:
+  - image: "images/about/pic2.jpg"
+    caption: "Consulting with families"
+    alt: "Dr. Mallika Kenia in consultation with a family and their young child"
+  - image: "images/about/pic3.jpg"
+    caption: "Health awareness talks"
+    alt: "Dr. Mallika Kenia speaking at a health awareness talk"
+  - image: "images/about/pic1.jpg"
+    caption: "Co-founder, The White Coat Network"
+    alt: "Dr. Mallika Kenia speaking at a White Coat Network event"
 ---
 
 <!-- TODO: replace the bracketed placeholders with Dr. Kenia's real details. -->
