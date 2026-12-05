@@ -22,5 +22,5 @@ Thumbs.db
 .idea
 
 # Local gems
-vendor/
-.bundle/
+/vendor/
+/.bundle/
